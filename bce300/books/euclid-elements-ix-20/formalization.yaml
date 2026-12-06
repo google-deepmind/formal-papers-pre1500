@@ -1,0 +1,55 @@
+version: "v0.4"
+project:
+  name: "euclid-elements-ix-20"
+  description: "Lean 4 (v4.36.0) formalization of Elements, Book IX, Proposition 20 (Infinitude of Prime Numbers)"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "Elements, Book IX, Proposition 20 (Infinitude of Prime Numbers)"
+    authors:
+      - "Euclid"
+    id: "euclid-elements-ix-20"
+    type: "book"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: -300
+    url: "https://www.claymath.org/library/historical/euclid/files/elem.9.20.html"
+    source_category: "books"
+    venue: "The Thirteen Books of Euclid's Elements, Vol. II (T. L. Heath translation, Cambridge University Press, 1908), p. 412"
+    note: "Original Greek text c. 300 BCE (J. L. Heiberg edition, 1883-1888) and T. L. Heath English translation (Cambridge University Press, 1908, Vol. II, p. 412; Heath d. 1940), via the Clay Mathematics Institute Historical Archive. Public domain worldwide (published before 1931; author and translator >70 years p.m.a.)."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.euclid_elements_ix_20.euclid_ix_20_more_primes"
+      file: "Papers/euclid_elements_ix_20/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.euclid_elements_ix_20.euclid_ix_20_indexed"
+      file: "Papers/euclid_elements_ix_20/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.euclid_elements_ix_20.euclid_ix_20_three_primes"
+      file: "Papers/euclid_elements_ix_20/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.euclid_elements_ix_20.euclid_ix_20_exists_card_primes"
+      file: "Papers/euclid_elements_ix_20/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.euclid_elements_ix_20.euclid_ix_20_exists_prime_gt"
+      file: "Papers/euclid_elements_ix_20/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.euclid_elements_ix_20.euclid_ix_20_infinite_primes"
+      file: "Papers/euclid_elements_ix_20/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"
