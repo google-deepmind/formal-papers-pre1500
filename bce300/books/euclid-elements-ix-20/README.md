@@ -1,5 +1,7 @@
 # Elements, Book IX, Proposition 20 (Infinitude of Prime Numbers)
 
+> This formalization is of the specific edition of the work recorded in [`formalization.yaml`](formalization.yaml). Other editions, translations, or subsequent revisions may differ. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 (`v4.36.0`) formalization of Euclid's *Elements*, Book IX, Proposition 20 (T. L. Heath translation, 1908; public domain, [source text](https://www.claymath.org/library/historical/euclid/files/elem.9.20.html)), in `Papers/euclid_elements_ix_20/Main.lean` (`namespace Papers.euclid_elements_ix_20`).
 
 ## Source & Attribution
